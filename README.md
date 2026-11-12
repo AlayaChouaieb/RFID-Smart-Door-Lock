@@ -9,7 +9,7 @@ A secure and real-time door locking system using an **STM32F407VGT6** microcontr
 
 | Component              | Function                             |
 |------------------------|--------------------------------------|
-| STM32F407VGT6          | Main microcontroller (NUCLEO board)  |
+| STM32F407VGT6          | Main microcontroller  |
 | RC522 RFID Module      | Reads RFID/NFC cards (SPI interface) |
 | 2x16 LCD Display (I2C) | Displays access status               |
 | Servo Motor (SG90)     | Controls door lock (PWM signal)      |
